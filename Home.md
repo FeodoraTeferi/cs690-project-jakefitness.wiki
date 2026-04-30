@@ -58,3 +58,6 @@ We create a digital fitness management system that enables users to organize wor
   * [FR9: Save workout data to local file](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/9)
   * [FR10: Display summary of last 7 days](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/10)
   * [NFR1: Portability and Data Persistence](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/11)
+
+## Visual Prototype
+<img width="876" height="554" alt="first-prototype" src="https://github.com/user-attachments/assets/e53ac956-998f-4519-913d-6c0f8ec2cdbb" />
