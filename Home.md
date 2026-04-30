@@ -39,22 +39,22 @@ We create a centralized, digital fitness management system that enables users to
 
 ## Use Cases
 * **UC1: Manage Personal Exercise Library**
-  * FR1: Add new exercise to library
-  * FR2: View all exercises in library
+  * [FR1: Add new exercise to library](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/1)
+  * [FR2: View all exercises in library](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/2)
 
 * **UC2: Create and Modify Weekly Schedules**
-  * FR3: Assign exercises to specific days
-  * FR4: Clear or edit scheduled exercises
+  * [FR3: Assign exercises to specific days](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/3)
+  * [FR4: Clear or edit scheduled exercises](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/4)
 
 * **UC3: Execute Daily Workout (Gym Mode)**
-  * FR5: Display current day's planned exercises
-  * FR6: Mark exercise as completed
+  * [FR5: Display current day's planned exercises](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/5)
+  * [FR6: Mark exercise as completed](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/6)
 
 * **UC4: Dynamic Workout Generator**
-  * FR7: Generate random workout of 3 exercises
-  * FR8: Filter random generation by category
+  * [FR7: Generate random workout of 3 exercises](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/7)
+  * [FR8: Filter random generation by category](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/8)
 
 * **UC5: Session History Tracking**
   * [FR9: Save workout data to local file](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/9)
-  * FR10: Display summary of last 7 days
-  * NFR1: Portability and Data Persistence
+  * [FR10: Display summary of last 7 days](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/10)
+  * [NFR1: Portability and Data Persistence](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/11)
