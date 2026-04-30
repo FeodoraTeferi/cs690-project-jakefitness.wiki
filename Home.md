@@ -35,26 +35,26 @@ He glances at his half-finished workout plan on the counter. “If only there we
 
 
 ## Business Requirements
-We create a centralized, digital fitness management system that enables users to organize workout plans, track exercise variety, and eliminate manual record-keeping, thereby improving consistency and reducing planning frustration.
+We create a digital fitness management system that enables users to organize workout plans, track exercise variety, and eliminate manual record-keeping, to improve consistency and reduce planning frustration.
 
 ## Use Cases
-* **UC1: Manage Personal Exercise Library**
+* **UC1: Manage personal exercise library**
   * [FR1: Add new exercise to library](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/1)
   * [FR2: View all exercises in library](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/2)
 
-* **UC2: Create and Modify Weekly Schedules**
+* **UC2: Create and modify weekly schedules**
   * [FR3: Assign exercises to specific days](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/3)
   * [FR4: Clear or edit scheduled exercises](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/4)
 
-* **UC3: Execute Daily Workout (Gym Mode)**
+* **UC3: Execute daily workout (gym mode)**
   * [FR5: Display current day's planned exercises](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/5)
   * [FR6: Mark exercise as completed](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/6)
 
-* **UC4: Dynamic Workout Generator**
+* **UC4: Dynamic workout generator**
   * [FR7: Generate random workout of 3 exercises](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/7)
   * [FR8: Filter random generation by category](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/8)
 
-* **UC5: Session History Tracking**
+* **UC5: Session history tracking**
   * [FR9: Save workout data to local file](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/9)
   * [FR10: Display summary of last 7 days](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/10)
   * [NFR1: Portability and Data Persistence](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/11)
