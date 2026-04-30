@@ -66,5 +66,12 @@ We create a digital fitness management system that enables users to organize wor
 
 * Low Priority (Bonus Features): Features like the random workout generator (UC4) are included to address boredom and variety. These are nice to have features that will be implemented once the core system is stable.
 
+## Constraints
+* User Interface: The app will be strictly console based.
+
+* Platform: The software must be developed using .NET, the latest version.
+
+* Environment: The project will be managed and hosted on a GitHub repository, with all relevant materials (code and documentation) stored there.
+
 ## Visual Prototype
 <img width="876" height="554" alt="first-prototype" src="https://github.com/user-attachments/assets/e53ac956-998f-4519-913d-6c0f8ec2cdbb" />
