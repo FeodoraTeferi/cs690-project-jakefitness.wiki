@@ -59,5 +59,12 @@ We create a digital fitness management system that enables users to organize wor
   * [FR10: Display summary of last 7 days](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/10)
   * [NFR1: Portability and Data Persistence](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/11)
 
+## Prioritization Reasoning
+* High Priority (Core Logic): These focus on the foundational needs of Jake. Without the ability to store exercises (UC1) and view a daily plan (UC3), the application fails to solve his primary problem of losing his notes and feeling disorganized at the gym.
+
+* Medium Priority (User Experience): These items, like tracking history (UC5), provide long-term value and motivation. While the app is functional without them, they are necessary for a complete fitness journey.
+
+* Low Priority (Bonus Features): Features like the random workout generator (UC4) are included to address boredom and variety. These are nice to have features that will be implemented once the core system is stable.
+
 ## Visual Prototype
 <img width="876" height="554" alt="first-prototype" src="https://github.com/user-attachments/assets/e53ac956-998f-4519-913d-6c0f8ec2cdbb" />
