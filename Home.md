@@ -37,34 +37,24 @@ He glances at his half-finished workout plan on the counter. “If only there we
 ## Business Requirements
 We create a centralized, digital fitness management system that enables users to organize workout plans, track exercise variety, and eliminate manual record-keeping, thereby improving consistency and reducing planning frustration.
 
-## Use Cases (UC)
-**UC1: Manage Personal Exercise Library**
+## Use Cases
+* **UC1: Manage Personal Exercise Library**
+  * FR1: Add new exercise to library
+  * FR2: View all exercises in library
 
-* Jake can curate his own list of movements so he doesn't have to look them up online repeatedly.
+* **UC2: Create and Modify Weekly Schedules**
+  * FR3: Assign exercises to specific days
+  * FR4: Clear or edit scheduled exercises
 
-* Links: FR1, FR2
+* **UC3: Execute Daily Workout (Gym Mode)**
+  * FR5: Display current day's planned exercises
+  * FR6: Mark exercise as completed
 
-**UC2: Create and Modify Weekly Schedules**
+* **UC4: Dynamic Workout Generator**
+  * FR7: Generate random workout of 3 exercises
+  * FR8: Filter random generation by category
 
-* Jake can assign specific exercise types to days of the week to replace his "cluttered paper" plan.
-
-* Links: FR3, FR4
-
-**UC3: Execute Daily Workout (Gym Mode)**
-
-* A streamlined view of "Today's Routine" to prevent the frustration of forgetting notes at home.
-
-* Links: FR5, FR6
-
-**UC4: Dynamic Workout Generator**
-
-* The system can suggest a "mix" of exercises based on Chris’s advice to avoid boredom.
-
-* Links: FR7, FR8
-
-**UC5: Session History Tracking**
-
-* Provides a simple log of completed workouts to visualize progress.
-
-* Links: FR9, FR10, NFR1
-
+* **UC5: Session History Tracking**
+  * [FR9: Save workout data to local file](https://github.com/FeodoraTeferi/cs690-project-jakefitness/issues/9)
+  * FR10: Display summary of last 7 days
+  * NFR1: Portability and Data Persistence
