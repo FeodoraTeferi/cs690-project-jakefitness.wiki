@@ -37,3 +37,21 @@ This release marks the completion of Iteration 1 for the Fitness Tracker project
 * **NFR1 (Data Persistance):** Storing all data in JSON file, maintaining entries after program has ended.
 
 * **UX Improvements:** Integrated Spectre.Console for intuitive arrow-key navigation and color-coding.
+
+## Release `v2.0.0`
+
+**Description**
+
+This release marks the completion of Iteration 2 for the Fitness Tracker project. This version has been refactored to into a three-tier modular architecture, ensuring high maintainability and separation of concerns. This version introduces advanced logic for progress tracking and randomized workout generation.
+
+**Key Deliverables:**
+
+* **Modular Refactoring (Core Upgrade):** Refactored the codebase into distinct modules: `Exercise` (Model), `WorkoutManager` (Logic), and `PersistenceManager` (Data I/O).
+
+* **FR6 (Progress Tracking):** Added the ability to mark specific exercises as "Complete," with statuses persisting across sessions.
+
+* **FR7 & FR8 (Workout Randomization):** Implemented a "Surprise Workout" generator that creates a 3-exercise routine, including support for category-specific filters (e.g., Strength or Cardio).
+
+* **Automated Testing:** Integrated an xUnit test suite to validate the core logic of the `WorkoutManager`.
+
+* **UX Improvements:** Optimized the Spectre.Console interface with nested tables and panels for better visibility of "Today's Routine" and library status.
