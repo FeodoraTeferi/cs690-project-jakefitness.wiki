@@ -21,7 +21,7 @@ Jake's Fitness Tracker is a CLI app designed to help you organize your workout l
 
   *  **Mark Exercise as Complete (FR6):** Check off exercises as you finish them. Your progress is saved automatically.
 
-  *  **Surprise Workout (FR7/FR8):** If you feel stuck or bored with your current routine, generate a random 3-exercise workout. You can also generate a surprise workout by category (e.g., "Strength" or "Yoga" only) to target specific goals.
+  *  **Surprise Workout (FR7/FR8):** If you feel stuck or bored with your current routine, generate a random 3-exercise workout. You can also generate a surprise workout by category (e.g., "Strength" or "Cardio" only) to target specific goals.
 
   *  **Advanced Routine Management (FR4):** Under "Edit/Clear Daily Routine," you can now specifically add or delete exercises from any day's schedule to keep your routine flexible.
 
