@@ -1,6 +1,18 @@
 # Overview
 Jake's Fitness Tracker is a CLI app designed to help you organize your workout library and schedule routines without the friction of doing things manually.
 
+## The Complete Guide to Jake's Fitness Tracker
+
+  * ****Getting Started:**** Navigate the menu using arrow keys.
+
+  * ****Library Management:**** Build your database of exercises with names, categories, and targeted body parts.
+
+  * ****The Scheduler:**** Map out your week by assigning library items to specific days.
+
+  * ****Workout Mode:**** View current day's to see what is scheduled. Check items off as you go to track completion.
+
+  * ****Surprise Workouts:**** Use the generator to create random 3-exercise sets, or filter them by category for a specific focus.
+
 ## Features & Navigation
 
 ### v1.0.0 Features:
