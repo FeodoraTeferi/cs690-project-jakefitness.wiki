@@ -1,7 +1,7 @@
 # Design Documentation
 
 ## Domain Model
-<img width="550" height="425" alt="Jake&#39;s Fitness App Domain Model" src="https://github.com/user-attachments/assets/baf86869-f241-42f5-b0af-014218005a89" />
+<img width="550" height="425" alt="Jake&#39;s Fitness App Domain Model" src="https://github.com/user-attachments/assets/9fae9341-3683-4309-be58-4eebf4ac3565" />
 
 * This class diagram outlines the core entities of the fitness tracker, including the Exercise library, WorkoutSession composition, and the DataManager for file persistence.
 
@@ -23,7 +23,7 @@
 <img width="550" height="425" alt="UC5" src="https://github.com/user-attachments/assets/ec837a03-9879-48af-96b3-a2080ba5a469" />
 
 ## Architecture
-<img width="352" height="880" alt="architecture-diagram" src="https://github.com/user-attachments/assets/1098bd77-f99c-4664-9229-bc48d018ac50" />
+<img width="354" height="996" alt="architecture-diagram" src="https://github.com/user-attachments/assets/618bdf45-f7a8-4089-9af2-70a859251782" />
 
 * The system follows a three-tier layered architecture consisting of the Presentation Layer (Console UI), Business Logic Layer (Fitness Engine), and Data Access Layer (JSON Persistence).
 
