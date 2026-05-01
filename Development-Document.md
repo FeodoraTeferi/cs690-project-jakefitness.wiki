@@ -3,14 +3,20 @@
 * ****Framework:**** .NET 8.0 Console Application
 * ****Storage:**** File-Based Storage (JSON)
 * ****Libraries:****
-  * `Spectre.Console`: Used for the CLI interface, color-coding, and arrow-key navigation.
-  * `System.Text.Json`: Used for persistent data storage.
+  
+  * `Spectre.Console`: Used for the CLI interface, panels, and interactive prompts.
+
+  *  `Newtonsoft.Json` / `System.Text.Json`: Used for persistent data storage.
+
+  *  `xUnit`: Used for automated unit testing of core logic.
 
 ## Architecture
-The application follows a modular design with a clear separation between data models and logic:
+The application follows a four-tier modular design with a clear separation between data models and logic:
 
-`Exercise.cs`: Defines the exercise object with `required` properties to ensure data integrity.
+  *  `Exercise.cs` **(Model):** Defines the exercise object (Name, Category, Description, IsCompleted).
 
-`Program.cs`: Handles the main execution loop, user input processing, and JSON serialization/deserialization.
+  *  `WorkoutManager.cs` **(Logic):** Contains the brain of the app and handles completion tracking and random workout generation.
 
-**Data Persistence:** Exercises and schedules are stored in local `library.json` and `schedule.json` files, ensuring your data is saved between sessions.
+  *  `Program.cs` **(UI):** Handles the main execution loop, user input processing, and JSON serialization/deserialization.
+
+  *  `PersistenceManager.cs` **(Data):** A dedicated module for saving and loading data to library.json which seperates file I/O from user interface logic.
