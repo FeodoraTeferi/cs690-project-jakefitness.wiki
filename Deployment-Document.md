@@ -4,7 +4,7 @@
 * **Internet Connection:** Required for the initial dotnet restore to download the `Spectre.Console` library.
 
 ## Installation Steps
-**1. Clone the Repository:**
+**1. Clone the Repository - To download locally, go into your machine's CLI and enter the following:**
 
 `git clone https://github.com/[YourUsername]/cs690-project-jakefitness.git`
 
