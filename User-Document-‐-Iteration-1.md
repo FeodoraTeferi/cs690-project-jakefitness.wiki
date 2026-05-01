@@ -13,4 +13,4 @@ Jake's Fitness Tracker is a CLI app designed to help you organize your workout l
 
 * ****Weekly Scheduling (F3):**** Select a day of the week, then use the Spacebar to select multiple exercises from your library to assign to that day.
 
-* ****Daily Routine (F4):**** Shows a dedicated panel containing only the exercises scheduled for the current day (based on your system clock).
+* ****Daily Routine (F5):**** Shows a dedicated panel containing only the exercises scheduled for the current day (based on your system clock).
