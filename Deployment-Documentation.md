@@ -10,11 +10,15 @@
 
 `cd cs690-project-jakefitness/FitnessTracker`
 
-**2. Restore Dependencies:**
+> **OR**
+
+**2. Download the v3.0.0 Source Code zip file.**
+
+**3. Restore Dependencies:**
 
 `dotnet restore`
 
-**3. Run the Application:**
+**4. Run the Application:**
 
 `dotnet run`
 
@@ -57,3 +61,9 @@ This release marks the completion of Iteration 2 for the Fitness Tracker project
 * **Automated Testing:** Integrated an xUnit test suite to validate the core logic of the `WorkoutManager`.
 
 * **UX Improvements:** Optimized the Spectre.Console interface with nested tables and panels for better visibility of "Today's Routine" and library status.
+
+## Release `v3.0.0`
+
+**Description**
+
+This is the final release of Jake's Fitness Tracker. All 8 functional requirements are implemented, the project is fully modularized into three distinct tiers, and a comprehensive test suite ensures stability. The UI is powered by Spectre.Console for a beautiful CLI experience.
