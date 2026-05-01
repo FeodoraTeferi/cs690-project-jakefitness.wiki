@@ -1,7 +1,7 @@
 ## Technical Stack
 * ****Language:**** C#
 * ****Framework:**** .NET 8.0 Console Application
-* ****Storage:**** JSON File
+* ****Storage:**** File-Based Storage (JSON)
 * ****Libraries:****
   * `Spectre.Console`: Used for the CLI interface, color-coding, and arrow-key navigation.
   * `System.Text.Json`: Used for persistent data storage.
