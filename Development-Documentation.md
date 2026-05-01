@@ -11,7 +11,7 @@
   *  `xUnit`: Used for automated unit testing of core logic.
 
 ## Architecture
-The application follows a four-tier modular design with a clear separation between data models and logic:
+The application follows a three-tier modular design with a clear separation between data models and logic:
 
   *  `Exercise.cs` **(Model):** Defines the exercise object (Name, Category, Description, IsCompleted).
 
