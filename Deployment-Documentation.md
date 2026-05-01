@@ -52,6 +52,8 @@ This release marks the completion of Iteration 2 for the Fitness Tracker project
 
 * **FR7 & FR8 (Workout Randomization):** Implemented a "Surprise Workout" generator that creates a 3-exercise routine, including support for category-specific filters (e.g., Strength or Cardio).
 
+* **FR4 (Routine Management):** Updated the scheduling system to allow users to add or delete exercises from specific daily routines without affecting the main library.
+
 * **Automated Testing:** Integrated an xUnit test suite to validate the core logic of the `WorkoutManager`.
 
 * **UX Improvements:** Optimized the Spectre.Console interface with nested tables and panels for better visibility of "Today's Routine" and library status.
