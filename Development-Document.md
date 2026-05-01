@@ -12,4 +12,4 @@ The application follows a modular design with a clear separation between data mo
 
 `Program.cs`: Handles the main execution loop, user input processing, and JSON serialization/deserialization.
 
-**Data Persistence:** Exercises and schedules are stored in local library.json and schedule.json files, ensuring your data is saved between sessions.
+**Data Persistence:** Exercises and schedules are stored in local `library.json` and `schedule.json` files, ensuring your data is saved between sessions.
