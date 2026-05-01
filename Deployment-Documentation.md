@@ -32,7 +32,7 @@ This release marks the completion of Iteration 1 for the Fitness Tracker project
 
 * **F3 (Scheduling):** Ability to assign library items to specific days of the week.
 
-* **F4 (Daily Routine):** Dynamic display of the current day's workout.
+* **F5 (Daily Routine):** Dynamic display of the current day's workout.
 
 * **NFR1 (Data Persistance):** Storing all data in JSON file, maintaining entries after program has ended.
 
